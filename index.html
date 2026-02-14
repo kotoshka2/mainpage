@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotoshka | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Kotoshka<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#hero">Главная</a>
+                <a href="#projects">Проекты</a>
+                <a href="#skills">Навыки</a>
+                <a href="#contact">Контакты</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="highlight-badge">Full Stack Developer</span>
+                <h1>Привет, я <span class="gradient-text">Kotoshka</span></h1>
+                <p class="subtitle">Я создаю современные, быстрые и красивые веб-приложения, превращая идеи в
+                    реальность.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">Мои работы</a>
+                    <a href="#contact" class="btn secondary">Связаться</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card float-animation">
+                    <i class="fa-solid fa-code icon-large"></i>
+                    <div class="code-snippet">
+                        <span class="code-line"><span class="c-keyword">const</span> <span
+                                class="c-var">developer</span> = {</span>
+                        <span class="code-line indent"> name: <span class="c-str">'Kotoshka'</span>,</span>
+                        <span class="code-line indent"> skills: [<span class="c-str">'PHP'</span>, <span
+                                class="c-str">'JS'</span>, <span class="c-str">'Docker'</span>],</span>
+                        <span class="code-line indent"> passion: <span class="c-bool">true</span></span>
+                        <span class="code-line">};</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Мои Проекты</h2>
+            <div class="projects-grid">
+                <!-- Project 1: YouTube Downloader -->
+                <a href="/downloader" class="project-card">
+                    <div class="card-image-wrapper">
+                        <div class="card-image placeholder-youtube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>YouTube Downloader</h3>
+                        <p>Мощный сервис для скачивания видео с поддержкой различных форматов. Реализован с
+                            использованием yt-dlp.</p>
+                        <div class="tech-tags">
+                            <span>PHP</span>
+                            <span>Docker</span>
+                            <span>yt-dlp</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2: Bug Reporter -->
+                <a href="/bug-reporter" class="project-card">
+                    <div class="card-image-wrapper">
+                        <div class="card-image placeholder-bug">
+                            <i class="fa-solid fa-bug"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bug Reporter</h3>
+                        <p>Инструмент для быстрого создания и отслеживания баг-репортов. Удобный интерфейс и интеграция
+                            с трекерами.</p>
+                        <div class="tech-tags">
+                            <span>PHP</span>
+                            <span>JS</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3: More -->
+                <div class="project-card">
+                    <div class="card-image-wrapper">
+                        <div class="card-image placeholder-tools">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Инструменты и Скрипты</h3>
+                        <p>Набор полезных утилит и скриптов для автоматизации рутинных задач.</p>
+                        <div class="tech-tags">
+                            <span>Node.js</span>
+                            <span>Python</span>
+                            <span>Bash</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/" class="link-btn"><i class="fa-brands fa-github"></i>
+                                GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Технологии</h2>
+            <div class="skills-grid">
+                <div class="skill-item"><i class="fa-brands fa-php"></i> <span>PHP</span></div>
+                <div class="skill-item"><i class="fa-brands fa-js"></i> <span>JavaScript</span></div>
+                <div class="skill-item"><i class="fa-brands fa-react"></i> <span>React</span></div>
+                <div class="skill-item"><i class="fa-brands fa-docker"></i> <span>Docker</span></div>
+                <div class="skill-item"><i class="fa-brands fa-html5"></i> <span>HTML5</span></div>
+                <div class="skill-item"><i class="fa-brands fa-css3-alt"></i> <span>CSS3</span></div>
+                <div class="skill-item"><i class="fa-brands fa-git-alt"></i> <span>Git</span></div>
+                <div class="skill-item"><i class="fa-solid fa-database"></i> <span>SQL</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <h3>Kotoshka<span class="dot">.</span></h3>
+                <p>Давайте создадим что-то удивительное вместе.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Kotoshka. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
